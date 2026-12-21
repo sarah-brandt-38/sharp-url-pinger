@@ -1,0 +1,13 @@
+# sarah-brandt-38 local ignores (9c12d1)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+.coverage
+*.log
+coverage.xml
